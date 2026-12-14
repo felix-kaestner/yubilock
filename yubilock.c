@@ -30,7 +30,7 @@ void SACLockScreenImmediate();
 bool is_yubikey_connected() {
   char command[256];
   snprintf(command, sizeof(command),
-           "system_profiler SPUSBDataType 2>/dev/null | grep -q '%s'",
+           "system_profiler SPUSBHostDataType SPUSBDataType 2>/dev/null | grep -q '%s'",
            YUBIKEY_NAME);
   return (system(command) == 0);
 }
