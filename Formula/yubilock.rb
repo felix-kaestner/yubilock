@@ -3,8 +3,8 @@ class Yubilock < Formula
   homepage "https://github.com/felix-kaestne/yubilock"
 
   url "https://github.com/felix-kaestner/yubilock.git", # url "ssh://git@github.com/felix-kaestner/yubilock.git"
-      tag:      "v0.0.2",
-      revision: "5a082bca3d88d69c8e1a323b5a23a6c08f1ddef0"
+      tag:      "v0.0.3",
+      revision: "5ed8100c57f49098b8358fd20fc73481c0627c2e"
 
   license "MIT"
 
